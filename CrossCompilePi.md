@@ -1,4 +1,4 @@
-Cross-compiling the Kernel Module for Raspberry Pi
+# Cross-compiling the Kernel Module for Raspberry Pi
 This is a very brief summary of how to cross-compile the kernel module on Ubuntu, for use on the Raspberry Pi (Raspbian).
 
 From your Raspberry Pi, take a copy of /proc/config.gz and copy it to Ubuntu. Unzip it using gunzip.
